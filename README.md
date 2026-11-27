@@ -38,7 +38,10 @@
 
 
 
-<img width="100" height="50" alt="image" src="https://64.media.tumblr.com/bc907cae89aec1fb0d9d939338a57409/63ef10277d9bffa6-d3/s250x400/aafb45dbc2764f55c47e40c117a199b0fe83eb72.gifv" />
+<p align="center">
+  <img src="https://64.media.tumblr.com/bc907cae89aec1fb0d9d939338a57409/63ef10277d9bffa6-d3/s250x400/aafb45dbc2764f55c47e40c117a199b0fe83eb72.gifv" width="9%" />
+  <img src="https://64.media.tumblr.com/7a69510ff0677368878dd9fcb491df39/ed7d79a3cf0f8979-4e/s100x200/3d1322a815504075250b1a494d543543b109a970.gifv" width="9%" />
+</p>
 
 
 
