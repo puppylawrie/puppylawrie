@@ -25,7 +25,7 @@
 
 　
 
-  law ⋮ lawrie : lori⠀𓂂　　sp8w9 873　　𓏲﹕　6teen ♡  
+  law ⋮ lawrie : lori⠀𓂂　　sp8w9 837　　𓏲﹕　6teen ♡  
   
   lawrie fictkin ,　dogkin　　 ⸝    pl / eng !! 
 
