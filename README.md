@@ -54,7 +54,7 @@
 
 
 
-[strawpage](https://puppyarale.straw.page/)  ⸝  [ATA](https://llcestdisorder.atabook.org)  ⸝ [pronouns](https://en.pronouns.page/@llcestdisorder)
+[strawpage](https://puppyarale.straw.page/)  ⸝  [ATA](https://llcestdisorder.atabook.org)  ⸝ [pronouns.cc](https://pronouns.cc/@sp8w937)
 
 
 
